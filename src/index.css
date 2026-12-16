@@ -1,0 +1,395 @@
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap");
+
+/* =========================================
+   LOVENOTE GLOBAL STYLES
+========================================= */
+
+:root {
+  font-family: "Poppins", "DM Sans", sans-serif;
+  color: #713D4B;
+  background: #FFF0F3;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #FFF0F3;
+  color: #713D4B;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+button:not(:disabled):hover {
+  transform: translateY(-2px);
+}
+
+button:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================================
+   PAGE TRANSITIONS
+========================================= */
+
+.route-transition {
+  width: 100%;
+  min-height: 100vh;
+  transform-origin: center;
+  will-change: opacity, transform;
+}
+
+/* =========================================
+   LOADING SCREEN
+========================================= */
+
+.app-loading {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: #FFF0F3;
+  color: #592638;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.loading-heart {
+  font-size: 62px;
+  line-height: 1;
+  color: #FF477E;
+}
+
+.app-loading p {
+  color: #765C66;
+}
+
+/* =========================================
+   CUTE GLOBAL HOVER EFFECTS
+========================================= */
+
+.theme-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.theme-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255, 71, 126, 0.12);
+}
+
+/* =========================================
+   LINK HOVER
+========================================= */
+
+a:hover {
+  color: #E92762;
+}
+
+/* =========================================
+   SELECTION
+========================================= */
+
+::selection {
+  background: #FFD1DE;
+  color: #592638;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF7F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F3A8BD;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF477E;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =========================================
+   LOVENOTE CREATE INVITATION
+   MATCHING THE REST OF THE WEBSITE
+========================================= */
+
+/* Page background */
+
+body #root .create-page {
+  background: #FFF0F3 !important;
+  color: #713D4B !important;
+}
+
+/* Header */
+
+body #root .create-page .create-header {
+  background: #FFFFFF !important;
+  border-bottom: 1px solid #F3B8C8 !important;
+  box-shadow: 0 2px 12px rgba(89, 38, 56, 0.05) !important;
+}
+
+/* Back button */
+
+body #root .create-page .back-button {
+  background: #FFFFFF !important;
+  border: 1px solid #E8AAB9 !important;
+  color: #713D4B !important;
+}
+
+body #root .create-page .back-button:hover {
+  background: #FFD1DE !important;
+  border-color: #FF477E !important;
+  color: #E92762 !important;
+}
+
+/* Logo */
+
+body #root .create-page .create-logo,
+body #root .create-page .create-logo svg {
+  color: #FF477E !important;
+}
+
+/* Form card */
+
+body #root .create-page .create-card {
+  background: #FFFFFF !important;
+  border: 1px solid #F3B8C8 !important;
+  border-radius: 24px !important;
+  box-shadow: 0 8px 25px rgba(89, 38, 56, 0.08) !important;
+}
+
+/* Envelope icon */
+
+body #root .create-page .create-icon {
+  background: #FFD1DE !important;
+  border: none !important;
+}
+
+body #root .create-page .create-icon span {
+  color: #FF477E !important;
+}
+
+/* Headings */
+
+body #root .create-page .create-eyebrow {
+  color: #FF477E !important;
+}
+
+body #root .create-page .create-card h1,
+body #root .create-page .create-card h2 {
+  color: #592638 !important;
+}
+
+body #root .create-page .create-description,
+body #root .create-page .generated-success p {
+  color: #765C66 !important;
+}
+
+/* Form labels */
+
+body #root .create-page .create-field label {
+  color: #592638 !important;
+}
+
+body #root .create-page .create-field label span {
+  color: #765C66 !important;
+}
+
+/* Inputs */
+
+body #root .create-page .create-field input,
+body #root .create-page .create-field textarea {
+  background: #FFFFFF !important;
+  border: 1px solid #E8AAB9 !important;
+  border-radius: 10px !important;
+  color: #713D4B !important;
+  box-shadow: none !important;
+}
+
+body #root .create-page .create-field input::placeholder,
+body #root .create-page .create-field textarea::placeholder {
+  color: #987783 !important;
+  opacity: 1;
+}
+
+body #root .create-page .create-field input:focus,
+body #root .create-page .create-field textarea:focus {
+  background: #FFFFFF !important;
+  border-color: #FF477E !important;
+  box-shadow: 0 0 0 3px rgba(255, 71, 126, 0.12) !important;
+}
+
+/* Character count */
+
+body #root .create-page .character-count {
+  color: #765C66 !important;
+}
+
+/* Error message */
+
+body #root .create-page .create-error {
+  background: #FFF0F3 !important;
+  border: 1px solid #F3B8C8 !important;
+  color: #E92762 !important;
+}
+
+/* Main action button */
+
+body #root .create-page .generate-button,
+body #root .create-page .copy-link-button {
+  background: #FF477E !important;
+  color: #FFFFFF !important;
+  border: none !important;
+  box-shadow: 0 5px 15px rgba(255, 71, 126, 0.20) !important;
+}
+
+body #root .create-page .generate-button:hover:not(:disabled),
+body #root .create-page .copy-link-button:hover {
+  background: #E92762 !important;
+}
+
+/* Generated success section */
+
+body #root .create-page .generated-success h2 {
+  color: #592638 !important;
+}
+
+body #root .create-page .generated-success p {
+  color: #765C66 !important;
+}
+
+/* Generated link */
+
+body #root .create-page .generated-link-box {
+  background: #FFF7F9 !important;
+  border: 1px solid #F3B8C8 !important;
+  border-radius: 12px !important;
+}
+
+body #root .create-page .generated-link-box svg {
+  color: #FF477E !important;
+}
+
+body #root .create-page .generated-link-box input {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #713D4B !important;
+}
+
+/* Secondary buttons */
+
+body #root .create-page .back-to-dashboard-button {
+  background: #FFD1DE !important;
+  color: #713D4B !important;
+  border: 1px solid #F3B8C8 !important;
+  box-shadow: none !important;
+}
+
+body #root .create-page .back-to-dashboard-button:hover {
+  background: #FFB4A2 !important;
+  border-color: #F3B8C8 !important;
+  color: #592638 !important;
+}
+
+/* Create another invitation */
+
+body #root .create-page .create-another-button {
+  background: transparent !important;
+  border: none !important;
+  color: #E92762 !important;
+}
+
+/* Decorations */
+
+body #root .create-page .create-decoration {
+  color: #FFB4A2 !important;
+}
+
+/* Footer */
+
+body #root .create-page .create-footer {
+  border-top: 1px solid #F3B8C8 !important;
+  color: #765C66 !important;
+}
+
+body #root .create-page .create-footer svg {
+  color: #FF477E !important;
+}

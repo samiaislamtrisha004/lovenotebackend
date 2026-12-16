@@ -1,0 +1,595 @@
+
+/* =========================================
+   LOVENOTE PUBLIC INVITATION
+   Strawberry Pink Theme
+========================================= */
+
+.public-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 55px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background: #FFF0F3;
+  color: #713D4B;
+  font-family: "Poppins", sans-serif;
+}
+
+.public-decoration {
+  position: fixed;
+  color: #FF477E;
+  opacity: 0.22;
+  pointer-events: none;
+  user-select: none;
+}
+
+.public-decoration-left {
+  top: 10%;
+  left: 8%;
+  font-size: 110px;
+  transform: rotate(-18deg);
+}
+
+.public-decoration-right {
+  right: 9%;
+  bottom: 10%;
+  font-size: 100px;
+  color: #FFB4A2;
+}
+
+/* MAIN CARD */
+
+.public-card {
+  width: 100%;
+  max-width: 650px;
+  padding: 45px 55px;
+  background: #FFFFFF;
+  border: 2px solid #FFD1DE;
+  border-radius: 28px;
+  box-shadow: 0 18px 55px rgba(180, 55, 91, 0.13);
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* TOP LABEL */
+
+.public-top-label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  color: #FF477E;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+/* ENVELOPE */
+
+.public-envelope {
+  font-size: 65px;
+  margin: 25px 0 15px;
+  animation: envelope-float 3s ease-in-out infinite;
+}
+
+@keyframes envelope-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+/* TEXT */
+
+.public-intro {
+  color: #FF477E;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.public-card h1 {
+  color: #592638;
+  font-size: 34px;
+  line-height: 1.35;
+  font-weight: 800;
+  margin: 0;
+}
+
+.public-card h1 span {
+  color: #FF477E;
+  display: block;
+}
+
+.public-heart-divider {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 22px 0;
+  color: #FF477E;
+  font-size: 22px;
+}
+
+.public-sender {
+  color: #713D4B;
+  font-size: 15px;
+  margin: 0 0 22px;
+}
+
+.public-sender strong {
+  color: #E92762;
+  font-weight: 800;
+}
+
+/* PERSONAL MESSAGE */
+
+.public-message {
+  width: 100%;
+  margin: 25px 0 30px;
+  padding: 22px 25px;
+  text-align: left;
+  background: #FFF0F3;
+  border: 2px solid #FFD1DE;
+  border-left: 6px solid #FF477E;
+  border-radius: 17px;
+  box-shadow: 0 7px 20px rgba(255, 71, 126, 0.09);
+}
+
+.message-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #E92762;
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.message-heading svg {
+  flex-shrink: 0;
+}
+
+.message-content {
+  position: relative;
+  padding: 0 5px;
+}
+
+.public-message .message-content p {
+  color: #592638;
+  font-size: 16px;
+  line-height: 1.9;
+  font-weight: 500;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 5px 0;
+}
+
+.message-quote {
+  color: #FF477E;
+  font-size: 38px;
+  font-family: Georgia, serif;
+  line-height: 0.8;
+  display: block;
+}
+
+.closing-quote {
+  text-align: right;
+}
+
+/* RESPONSE SECTION */
+
+.public-response-actions {
+  margin-top: 25px;
+}
+
+.response-question {
+  color: #592638;
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+/* BUTTON AREA */
+
+.public-response-buttons {
+  width: 100%;
+  min-height: 150px;
+  position: relative;
+  display: block;
+  margin: 0 auto;
+}
+
+/* YES BUTTON */
+
+.accept-invitation-button {
+  position: absolute;
+  left: 0;
+  top: 0;
+  min-height: 52px;
+  width: 55%;
+  padding: 14px 15px;
+  border: none;
+  border-radius: 13px;
+  background: #FF477E;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  box-shadow: 0 7px 18px rgba(255, 71, 126, 0.28);
+  transition: background 0.2s ease, transform 0.2s ease;
+  z-index: 2;
+}
+
+.accept-invitation-button:hover {
+  background: #E92762;
+  transform: translateY(-3px);
+}
+
+/* NO BUTTON - SMOOTH MOVEMENT */
+
+.decline-invitation-button {
+  position: absolute;
+  top: 0;
+  right: 0;
+  min-height: 52px;
+  width: 40%;
+  padding: 13px 12px;
+  border: 2px solid #E8AAB9;
+  border-radius: 13px;
+  background: #FFD1DE;
+  color: #713D4B;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  z-index: 3;
+  white-space: nowrap;
+  touch-action: none;
+  user-select: none;
+
+  transition:
+    left 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    top 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+  will-change: left, top;
+}
+
+.decline-invitation-button:hover {
+  background: #FFB4C7;
+  box-shadow: 0 7px 18px rgba(255, 71, 126, 0.16);
+}
+
+.no-button-hint {
+  color: #765C66;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 0;
+}
+
+/* DATE FORM */
+
+.date-form-section {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.date-form-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.date-form-heading h2 {
+  color: #E92762;
+  font-size: 23px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.date-form-heading p {
+  color: #765C66;
+  font-size: 14px;
+}
+
+.public-form-field {
+  margin-bottom: 19px;
+}
+
+.public-form-field label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #592638;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.public-form-field label svg {
+  color: #FF477E;
+}
+
+.public-form-field input,
+.public-form-field textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1.5px solid #E8AAB9;
+  border-radius: 11px;
+  background: #FFFFFF;
+  color: #592638;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.public-form-field input:focus,
+.public-form-field textarea:focus {
+  border-color: #FF477E;
+  box-shadow: 0 0 0 3px rgba(255, 71, 126, 0.13);
+}
+
+.public-form-field input::placeholder,
+.public-form-field textarea::placeholder {
+  color: #947681;
+}
+
+.public-form-field textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+/* FORM BUTTONS */
+
+.confirm-date-button {
+  width: 100%;
+  min-height: 50px;
+  border: none;
+  border-radius: 12px;
+  background: #FF477E;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  transition: background 0.2s ease;
+}
+
+.confirm-date-button:hover {
+  background: #E92762;
+}
+
+.confirm-date-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.cancel-date-button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  border: 1px solid #E8AAB9;
+  border-radius: 12px;
+  background: #FFF0F3;
+  color: #713D4B;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cancel-date-button:hover {
+  background: #FFD1DE;
+}
+
+/* RESPONSE RESULT */
+
+.response-result {
+  margin-top: 30px;
+  padding: 25px;
+  border-radius: 18px;
+}
+
+.accepted-result,
+.declined-result {
+  background: #FFF0F3;
+  border: 1px solid #FFD1DE;
+}
+
+.result-emoji {
+  font-size: 55px;
+  margin-bottom: 12px;
+}
+
+.response-result h2 {
+  color: #E92762;
+  font-size: 25px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.response-result p {
+  color: #713D4B;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.result-hearts {
+  color: #FF477E;
+  font-size: 24px;
+  margin-top: 15px;
+}
+
+/* ERROR */
+
+.public-error {
+  padding: 12px 15px;
+  margin: 15px 0;
+  background: #FFF0F0;
+  border: 1px solid #F2A5A5;
+  border-radius: 10px;
+  color: #A92323;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* FOOTER */
+
+.public-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  color: #765C66;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 35px;
+}
+
+.public-footer svg {
+  color: #FF477E;
+}
+
+/* LOADING */
+
+.public-loading {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #FFF0F3;
+  color: #713D4B;
+  font-family: "Poppins", sans-serif;
+}
+
+.public-loading-heart {
+  color: #FF477E;
+  font-size: 65px;
+  animation: loading-heart 1s ease-in-out infinite;
+}
+
+.public-loading p {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+@keyframes loading-heart {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+}
+
+/* NOT FOUND */
+
+.unavailable-card {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.unavailable-card h1 {
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.unavailable-card > p {
+  color: #713D4B;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.unavailable-note {
+  color: #765C66 !important;
+  font-size: 13px !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .public-page {
+    padding: 25px 13px;
+  }
+
+  .public-card {
+    padding: 32px 20px;
+    border-radius: 22px;
+  }
+
+  .public-top-label {
+    font-size: 10px;
+    letter-spacing: 1px;
+    gap: 5px;
+  }
+
+  .public-envelope {
+    font-size: 55px;
+  }
+
+  .public-card h1 {
+    font-size: 27px;
+  }
+
+  .public-sender {
+    font-size: 13px;
+  }
+
+  .public-message {
+    padding: 19px 17px;
+  }
+
+  .public-message .message-content p {
+    font-size: 14px;
+  }
+
+  .public-response-buttons {
+    min-height: 150px;
+  }
+
+  .accept-invitation-button {
+    width: 55%;
+    font-size: 12px;
+    padding: 12px 7px;
+  }
+
+  .decline-invitation-button {
+    width: 42%;
+    font-size: 12px;
+    padding: 12px 5px;
+  }
+
+  .public-decoration-left {
+    font-size: 65px;
+    left: 2%;
+  }
+
+  .public-decoration-right {
+    font-size: 65px;
+    right: 2%;
+  }
+
+  .date-form-heading h2 {
+    font-size: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .public-envelope,
+  .public-loading-heart {
+    animation: none;
+  }
+
+  .decline-invitation-button,
+  .accept-invitation-button {
+    transition: none;
+  }
+}

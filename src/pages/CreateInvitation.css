@@ -1,0 +1,586 @@
+
+/* =========================================
+   LOVENOTE - CREATE INVITATION
+   OFFICIAL STRAWBERRY PINK THEME
+========================================= */
+
+.create-page {
+  min-height: 100vh !important;
+  width: 100% !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 18px 50px;
+  position: relative;
+  overflow: hidden;
+  background: #FFF0F3 !important;
+  color: #713D4B !important;
+}
+
+/* HEADER */
+
+.create-page .create-header {
+  width: calc(100% + 36px);
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #FFFFFF !important;
+  border-bottom: 1px solid #F3B8C8;
+  box-shadow: 0 2px 12px rgba(89, 38, 56, 0.05);
+  position: relative;
+  z-index: 5;
+}
+
+.create-page .back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #FFFFFF !important;
+  border: 1px solid #E8AAB9 !important;
+  border-radius: 30px;
+  color: #713D4B !important;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.create-page .back-button:hover {
+  background: #FFD1DE !important;
+  border-color: #FF477E !important;
+  color: #E92762 !important;
+}
+
+.create-page .create-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #FF477E !important;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.create-page .create-logo svg {
+  color: #FF477E !important;
+}
+
+.create-page .header-spacer {
+  width: 100px;
+}
+
+/* MAIN CONTAINER */
+
+.create-page .create-container {
+  width: 100%;
+  max-width: 650px;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 45px 0;
+  position: relative;
+}
+
+/* DECORATIONS */
+
+.create-page .create-decoration {
+  position: absolute;
+  color: #FFB4A2 !important;
+  pointer-events: none;
+  user-select: none;
+  animation: createFloat 3.5s ease-in-out infinite;
+}
+
+.create-page .decoration-one {
+  top: 8%;
+  left: -8%;
+  font-size: 55px;
+}
+
+.create-page .decoration-two {
+  top: 18%;
+  right: -7%;
+  font-size: 35px;
+  animation-delay: 0.8s;
+}
+
+@keyframes createFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* FORM CARD */
+
+.create-page .create-card {
+  width: 100%;
+  max-width: 530px;
+  padding: 40px 38px 27px;
+  background: #FFFFFF !important;
+  border: 1px solid #F3B8C8 !important;
+  border-radius: 24px;
+  box-shadow: 0 12px 35px rgba(89, 38, 56, 0.12) !important;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  animation: createAppear 0.45s ease both;
+}
+
+@keyframes createAppear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ICON */
+
+.create-page .create-icon {
+  width: 78px;
+  height: 78px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+  background: #FFD1DE !important;
+  border: 1px solid #F3B8C8 !important;
+  border-radius: 50%;
+}
+
+.create-page .create-icon span {
+  font-size: 39px;
+}
+
+/* TITLES */
+
+.create-page .create-eyebrow {
+  color: #FF477E !important;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 11px;
+}
+
+.create-page .create-card h1 {
+  color: #592638 !important;
+  font-size: clamp(27px, 5vw, 35px);
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 10px;
+}
+
+.create-page .create-description {
+  color: #765C66 !important;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+/* FORM */
+
+.create-page .create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  text-align: left;
+}
+
+.create-page .create-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.create-page .create-field label {
+  color: #592638 !important;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.create-page .create-field label span {
+  color: #765C66 !important;
+  font-weight: 400;
+}
+
+/* INPUTS */
+
+.create-page .create-field input,
+.create-page .create-field textarea {
+  width: 100%;
+  padding: 14px 15px;
+  background: #FFFFFF !important;
+  border: 1px solid #E8AAB9 !important;
+  border-radius: 10px;
+  color: #713D4B !important;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  box-shadow: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.create-page .create-field input::placeholder,
+.create-page .create-field textarea::placeholder {
+  color: #765C66 !important;
+  opacity: 1;
+}
+
+.create-page .create-field input:focus,
+.create-page .create-field textarea:focus {
+  background: #FFFFFF !important;
+  border-color: #FF477E !important;
+  box-shadow: 0 0 0 3px rgba(255, 71, 126, 0.15) !important;
+}
+
+.create-page .create-field textarea {
+  min-height: 125px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.create-page .character-count {
+  align-self: flex-end;
+  color: #765C66 !important;
+  font-size: 11px;
+}
+
+/* ERROR */
+
+.create-page .create-error {
+  padding: 11px 14px;
+  background: #FFF0F3 !important;
+  border: 1px solid #F3B8C8 !important;
+  border-radius: 10px;
+  color: #E92762 !important;
+  font-size: 12px;
+  text-align: left;
+}
+
+/* GENERATE BUTTON */
+
+.create-page .generate-button {
+  width: 100%;
+  min-height: 50px;
+  padding: 14px 18px;
+  border: none !important;
+  border-radius: 30px;
+  background: #FF477E !important;
+  color: #FFFFFF !important;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  box-shadow: 0 5px 15px rgba(255, 71, 126, 0.20);
+}
+
+.create-page .generate-button:hover:not(:disabled) {
+  background: #E92762 !important;
+  box-shadow: 0 8px 20px rgba(255, 71, 126, 0.28);
+  transform: translateY(-2px);
+}
+
+.create-page .generate-button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+/* GENERATED SECTION */
+
+.create-page .generated-section {
+  padding: 8px 0;
+  animation: createAppear 0.4s ease both;
+}
+
+.create-page .generated-success {
+  margin-bottom: 23px;
+}
+
+.create-page .generated-success > span {
+  display: block;
+  font-size: 46px;
+  margin-bottom: 12px;
+}
+
+.create-page .generated-success h2 {
+  color: #592638 !important;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.create-page .generated-success p {
+  color: #765C66 !important;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* LINK BOX */
+
+.create-page .generated-link-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #FFF0F3 !important;
+  border: 1px solid #F3B8C8 !important;
+  border-radius: 12px;
+  margin-bottom: 17px;
+}
+
+.create-page .generated-link-box svg {
+  flex-shrink: 0;
+  color: #FF477E !important;
+}
+
+.create-page .generated-link-box input {
+  flex: 1;
+  min-width: 0;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #713D4B !important;
+  font-size: 11px;
+}
+
+/* COPY BUTTON */
+
+.create-page .copy-link-button {
+  width: 100%;
+  min-height: 48px;
+  padding: 13px;
+  border: none !important;
+  border-radius: 30px;
+  background: #FF477E !important;
+  color: #FFFFFF !important;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+
+.create-page .copy-link-button:hover {
+  background: #E92762 !important;
+}
+
+/* PREVIEW AND DASHBOARD */
+
+.create-page .back-to-dashboard-button {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 12px;
+  padding: 12px 16px;
+  border: 1px solid #F3B8C8 !important;
+  border-radius: 30px;
+  background: #FFD1DE !important;
+  color: #713D4B !important;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.create-page .back-to-dashboard-button:hover {
+  background: #FFB4A2 !important;
+  border-color: #FF477E !important;
+  color: #592638 !important;
+}
+
+/* CREATE ANOTHER */
+
+.create-page .create-another-button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border: none !important;
+  background: transparent !important;
+  color: #E92762 !important;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-page .create-another-button:hover {
+  color: #E92762 !important;
+  text-decoration: underline;
+}
+
+/* FOOTER */
+
+.create-page .create-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 29px;
+  padding-top: 17px;
+  border-top: 1px solid #F3B8C8;
+  color: #765C66 !important;
+  font-size: 11px;
+}
+
+.create-page .create-footer svg {
+  color: #FF477E !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .create-page .create-header {
+    padding: 0 15px;
+  }
+
+  .create-page .create-logo {
+    font-size: 17px;
+  }
+
+  .create-page .header-spacer {
+    width: 65px;
+  }
+
+  .create-page .back-button {
+    padding: 9px 11px;
+    font-size: 11px;
+  }
+
+  .create-page .create-container {
+    padding: 30px 0;
+  }
+
+  .create-page .create-card {
+    padding: 32px 22px 23px;
+  }
+
+  .create-page .decoration-one {
+    left: -5%;
+    font-size: 35px;
+  }
+
+  .create-page .decoration-two {
+    right: -3%;
+    font-size: 27px;
+  }
+}
+
+@media (max-width: 380px) {
+  .create-page .create-header {
+    min-height: 68px;
+  }
+
+  .create-page .create-logo {
+    font-size: 15px;
+  }
+
+  .create-page .create-card {
+    padding: 27px 17px 20px;
+  }
+
+  .create-page .generated-link-box {
+    gap: 6px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .create-page .create-card,
+  .create-page .create-decoration {
+    animation: none !important;
+  }
+}
+
+/* =========================================
+   LOVENOTE - EXTRA BRIGHT FORM COLORS
+   VISUAL COLOR OVERRIDES ONLY
+========================================= */
+
+/* Bright strawberry page background */
+.create-page {
+  background: #FFDCE7 !important;
+}
+
+/* White card with a stronger pink outline */
+.create-page .create-card {
+  background: #FFFFFF !important;
+  border: 2px solid #FF477E !important;
+  box-shadow: 0 12px 35px rgba(255, 71, 126, 0.25) !important;
+}
+
+/* Bright pink icon circle */
+.create-page .create-icon {
+  background: #FF477E !important;
+  border: 1px solid #FF477E !important;
+}
+
+.create-page .create-icon span {
+  color: #FFFFFF !important;
+}
+
+/* Stronger strawberry-pink headings */
+.create-page .create-eyebrow {
+  color: #E92762 !important;
+}
+
+.create-page .create-card h1 {
+  color: #592638 !important;
+}
+
+/* Pink-tinted input backgrounds and vivid borders */
+.create-page .create-field input,
+.create-page .create-field textarea {
+  background: #FFF0F3 !important;
+  border: 1.5px solid #FF477E !important;
+  color: #592638 !important;
+}
+
+/* Focused inputs */
+.create-page .create-field input:focus,
+.create-page .create-field textarea:focus {
+  background: #FFFFFF !important;
+  border-color: #E92762 !important;
+  box-shadow: 0 0 0 4px rgba(255, 71, 126, 0.20) !important;
+}
+
+/* Main button */
+.create-page .generate-button,
+.create-page .copy-link-button {
+  background: #FF477E !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 5px 18px rgba(255, 71, 126, 0.35) !important;
+}
+
+/* Secondary buttons */
+.create-page .back-to-dashboard-button {
+  background: #FFD1DE !important;
+  border: 1px solid #FF477E !important;
+  color: #592638 !important;
+}
+
+/* Generated link area */
+.create-page .generated-link-box {
+  background: #FFD1DE !important;
+  border: 1px solid #FF477E !important;
+}
+
+/* Decorative hearts */
+.create-page .create-decoration {
+  color: #FF477E !important;
+}
+
+/* Footer */
+.create-page .create-footer {
+  border-top-color: #FF477E !important;
+}
